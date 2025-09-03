@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import Bl from "../assets/Bl.png";
 
 const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -18,7 +19,7 @@ const Header: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link to="/" className="flex items-center space-x-2">
-            <img src="/src/assets/Bl.png" alt="Xender Lab" className="h-28 sm:h-16 md:h-20 lg:h-24 xl:h-28 w-auto" />
+            <img src={Bl} alt="Xender Lab" className="h-28 sm:h-16 md:h-20 lg:h-24 xl:h-28 w-auto" />
           </Link>
           
           {/* Desktop Navigation */}

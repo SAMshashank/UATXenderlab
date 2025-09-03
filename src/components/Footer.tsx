@@ -1,5 +1,6 @@
 import React from 'react';
 import { Target, Mail, Phone, MapPin } from 'lucide-react';
+import wh from "../assets/wh.png";
 
 const Footer: React.FC = () => {
   return (
@@ -9,7 +10,7 @@ const Footer: React.FC = () => {
           {/* Company Info */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
-              <img src="/src/assets/wh.png" alt="Xender Lab" className="h-32 sm:h-20 md:h-24 lg:h-28 xl:h-32 w-auto" />
+              <img src={wh} alt="Xender Lab" className="h-32 sm:h-20 md:h-24 lg:h-28 xl:h-32 w-auto" />
             </div>
             <p className="text-gray-300 leading-relaxed mb-6">
               AI-powered deal flow platform connecting innovative startups with global investors 

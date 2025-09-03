@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Mail, Send, ChevronDown, Clock } from 'lucide-react';
 import emailjs from '@emailjs/browser';
-
+import con from "../assets/call.png";
 
 interface DeviceInfo {
   device: {
@@ -212,7 +212,7 @@ const Contact: React.FC = () => {
       {/* Background Watermarks */}
       <div className="absolute top-0 right-0 w-96 h-96 opacity-10 pointer-events-none">
         <img 
-          src="/src/assets/call.png" 
+          src={con}
           alt="Call background" 
           className="w-full h-full object-contain blur-sm"
         />
@@ -220,7 +220,7 @@ const Contact: React.FC = () => {
       
       <div className="absolute bottom-0 left-0 w-96 h-96 opacity-10 pointer-events-none">
         <img 
-          src="/src/assets/call.png" 
+          src={con}
           alt="Call background" 
           className="w-full h-full object-contain blur-sm"
         />
